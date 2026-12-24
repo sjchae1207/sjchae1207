@@ -3,7 +3,7 @@
 - 🌱 Current position: Assistant Professor at Soongsil University
 - 🎓 Got a Ph.D. in Mathematical Sciences at KAIST
 - 💞️ I’m looking to collaborate on modeling biological phenomena, and also data analysis in various fields, such as genomics.
-- 📫 How to reach me: sc321_at_rice.edu
+- 📫 How to reach me: sjchae_at_ssu.ac.kr
 
 <!---
 sjchae1207/sjchae1207 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
