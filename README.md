@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @sjchae1207
 - 👀 I’m interested in Mathematical modeling of circadian clocks, intracellular movement of proteins, and immunotherapy. 
-- 🌱 Current position: Postdoctoral Associate in Igoshin group at Rice University.
+- 🌱 Current position: Assistant Professor at Soongsil University
 - 🎓 Got a Ph.D. in Mathematical Sciences at KAIST
 - 💞️ I’m looking to collaborate on modeling biological phenomena, and also data analysis in various fields, such as genomics.
 - 📫 How to reach me: sc321_at_rice.edu
